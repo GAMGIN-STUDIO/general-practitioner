@@ -289,15 +289,15 @@ body {
 						}
 					}
 
-					& a:nth-child(3) {
-						& .icon {
-							color: plum;
-						}
-					}
-
 					& a:nth-child(2) {
 						& .icon {
 							color: var(--secondary-color-a);
+						}
+					}
+
+					& a:nth-child(3) {
+						& .icon {
+							color: plum;
 						}
 					}
 
@@ -776,12 +776,31 @@ background: linear-gradient(
 
 						& > li .icon {
 							font-size: 2rem;
-						}
 
+							& .fa-user-injured {
+								color: var(--quaternary-color);
+								text-shadow: 0.1rem 0.1rem 0.1rem rgb(50, 50, 50);
+							}
 
-						& > li:first-child .icon {
-							color: var(--quaternary-color);
-							text-shadow: 0.1rem 0.1rem 0.1rem rgb(50, 50, 50);
+							& .fa-hand-sparkles {
+								color: white;
+								text-shadow: 0.1rem 0.1rem 0.1rem var(--secondary-color-b);
+							}
+
+							&  .fa-calendar-days{
+								color: var(--secondary-color-a);
+								text-shadow: 0.1rem 0.1rem 0.1rem var(--primary-color);
+							}
+
+							&  .fa-syringe{
+								color: #5EC6C6;
+								text-shadow: 0.1rem 0.1rem 0.1rem  grey;		
+							}
+
+							&  .fa-phone{
+								color: #35A875;
+								text-shadow: 0.1rem 0.1rem 0.1rem  green;		
+							}
 						}
 
 						& > li:nth-child(2) {
@@ -790,16 +809,6 @@ background: linear-gradient(
 							& time, & strong {
 								font-weight: 500;
 							}
-
-							& .icon {
-								color: white;
-								text-shadow: 0.1rem 0.1rem 0.1rem var(--secondary-color-b);
-							}
-						}
-
-						& > li:nth-child(3) .icon {
-							color: var(--secondary-color-a);
-							text-shadow: 0.1rem 0.1rem 0.1rem var(--primary-color);
 						}
 
 						& time, & strong {
@@ -836,8 +845,6 @@ background: linear-gradient(
 					color: var(--secondary-color-a);
 					text-shadow: 0.075rem 0.075rem 0.075rem  var(--primary-color);		
 				}
-
-
 			}
 		}
 
