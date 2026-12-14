@@ -2190,6 +2190,24 @@ html.firefox {
 	}
 }
 
+@media(max-width: 520px){
+	body {
+		& main {
+			& section#services {
+				& li.service-item.VIII {
+					& details {
+						& .gallery-box.more {
+							flex-direction: column;
+							gap: clamp(12px, 2.1vw, 27px);
+
+						}
+					}
+				}
+			}
+		}
+	}
+}
+
 @media(max-width: 500px){
 	body {
 		& main {
